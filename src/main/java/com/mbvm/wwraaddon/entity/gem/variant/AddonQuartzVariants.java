@@ -94,7 +94,7 @@ public enum AddonQuartzVariants implements GemVariant {
         //here I add 2 examples
         //register variants here, example_quartz is the id, the variant is for QUARTZ entity from main mod, and the data is from the EXAMPLE value
         //make sure to keep using  your WWRAAddon namespace with your mod Id, so if two addons add same gem it wont conflict
-        GemVariantRegistry.register(Identifier.fromNamespaceAndPath(WWRAAddon.MOD_ID, "example1_quartz"), ModEntities.QUARTZ.get(), DEAD_ROSE.getData());
+        GemVariantRegistry.register(Identifier.fromNamespaceAndPath(WWRAAddon.MOD_ID, "dead_rose_quartz"), ModEntities.QUARTZ.get(), DEAD_ROSE.getData());
         GemVariantRegistry.register(Identifier.fromNamespaceAndPath(WWRAAddon.MOD_ID, "example2_quartz"), ModEntities.QUARTZ.get(), EXAMPLE2.getData());
     }
 }
