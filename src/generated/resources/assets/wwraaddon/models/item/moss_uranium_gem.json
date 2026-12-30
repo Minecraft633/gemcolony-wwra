@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "wwraaddon:item/moss_uranium_gem"
+  }
+}

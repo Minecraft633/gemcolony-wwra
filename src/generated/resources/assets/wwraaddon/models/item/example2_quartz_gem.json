@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "wwraaddon:item/example2_quartz_gem"
+  }
+}

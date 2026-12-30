@@ -1,0 +1,23 @@
+{
+  "itemGroup.wwraaddon": "Example Mod Tab",
+  "block.wwraaddon.example_block": "Example Block",
+
+  "item.wwraaddon.prehnite_gem": "Prehnite Gem",
+  "entity.wwraaddon.prehnite": "Prehnite",
+
+  "item.wwraaddon.pyrite_gem": "Pyrite Gem",
+  "entity.wwraaddon.pyrite": "Pyrite",
+
+  "item.wwraaddon.dead_rose_quartz_gem": "Dead Rose Quartz Gem",
+  "entity.wwraaddon.dead_rose_quartz": "Dead Rose Quartz",
+
+  "wwraaddon.configuration.title": "ExampleAddon Configs",
+  "wwraaddon.configuration.section.exampladdon.common.toml": "ExampleAddon Configs",
+  "wwraaddon.configuration.section.exampladdon.common.toml.title": "ExampleAddon Configs",
+  "wwraaddon.configuration.items": "Item List",
+  "wwraaddon.configuration.logDirtBlock": "Log Dirt Block",
+  "wwraaddon.configuration.magicNumberIntroduction": "Magic Number Text",
+  "wwraaddon.configuration.magicNumber": "Magic Number",
+
+  "creativetab.WWRAAddon.example_addon_tab": "Example Addon Tab"
+}
